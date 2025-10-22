@@ -1,0 +1,17 @@
+Binaries
+DeriveDateCache
+Intermediate
+Saved
+Build
+
+
+
+.vscode
+.vs
+*.VC.db
+*.opensdf
+*.sln
+*.suo
+*.sdf
+*.xcodeproj
+*.xcworkspace
